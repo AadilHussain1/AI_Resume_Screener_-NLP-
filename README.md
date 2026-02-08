@@ -65,7 +65,7 @@ AI_CV_Screener/
 
 ## Installation & Setup
 **Clone the Repository**
-git clone https://github.com/AadilHussain1/AI-Resume-Screener.git
+git clone https://github.com/AadilHussain1/AI_Resume_Screener_-NLP-.git
 cd AI-Resume-Screener
 
 **Create Virtual Environment (Optional but Recommended)**
