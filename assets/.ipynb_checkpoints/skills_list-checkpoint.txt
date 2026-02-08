@@ -1,0 +1,10 @@
+Python
+Machine Learning
+Deep Learning
+NLP
+TensorFlow
+PyTorch
+SQL
+Java
+Cybersecurity
+Data Science
